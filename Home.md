@@ -15,4 +15,6 @@ Because this considers as a small project and in order for user to be able to ad
     };
 
 Take a look at a sample you'll get with this code:
+![react pagination](https://raw.githubusercontent.com/alexjolig/Professional-pagination-using-react-without-JSX/master/React-App.png)
 
+There' no extra info to add. Enjoy!
